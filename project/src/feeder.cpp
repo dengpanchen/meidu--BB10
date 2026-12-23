@@ -206,8 +206,8 @@ bool Feeder::openBook(Book* pBook) {
     return true;
 }
 
-bool Feeder::isStart() const { return fs->firstIndex <= 0; }
-bool Feeder::isEnd() const { return fs->nextIndex >= (int)fs->doc.paragraphsData.size(); }
+bool Feeder::isStart() { return fs->firstIndex <= 0; }
+bool Feeder::isEnd() { return fs->nextIndex >= (int)fs->doc.paragraphsData.size(); }
 
 void Feeder::loadNext() {
     int n = (int)fs->doc.paragraphsData.size();
@@ -223,11 +223,11 @@ void Feeder::loadPrev() {
     fs->firstIndex = begin;
 }
 
-void Feeder::jumpTo(qint64 newPosition) {
-    int idx = fs->indexForOffset(newPosition);
+void Feeder::jumpTo(qint64 pos) {
+    int idx = fs->indexForOffset(pos);
     fs->firstIndex = idx;
     fs->nextIndex = idx;
-    emit newPosition(newPosition);
+    emit newPosition(pos);
 }
 
 void Feeder::clear() {
@@ -236,19 +236,19 @@ void Feeder::clear() {
     fs->nextIndex = 0;
 }
 
-void Feeder::setEncode(const QString& newEncode) {
+void Feeder::setEncode(const QString& enc) {
     if (fs->isEpub) {
         fs->encode = "EPUB";
         if (fs->book) fs->book->setEncode("EPUB");
-        emit newEncode("EPUB");
+        emit newEncode(QString("EPUB"));
         return;
     }
-    fs->encode = newEncode;
-    if (fs->book) fs->book->setEncode(newEncode);
-    fs->buildTxt(newEncode);
+    fs->encode = enc;
+    if (fs->book) fs->book->setEncode(enc);
+    fs->buildTxt(enc);
     clear();
     if (fs->book) jumpTo(fs->book->lastPosition());
-    emit newEncode(newEncode);
+    emit newEncode(enc);
 }
 
 void Feeder::search(const QString& word) {
