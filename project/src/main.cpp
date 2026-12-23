@@ -3,6 +3,7 @@
 
 #include <QDir>
 #include <cstdio>
+#include <cstdlib>
 #include <QLocale>
 #include <QTimer>
 #include <QTranslator>
@@ -20,17 +21,39 @@ Setting* g_appSetting = 0;
 // QNX runtime does not export __dso_handle; clang emits it for static init guards.
 extern "C" void* __dso_handle = 0;
 
-static void logStep(const char* msg) {
-    QDir().mkpath("./data");
-    FILE* f = std::fopen("./data/startup.log", "a");
-    if (f) {
-        std::fprintf(f, "%s\n", msg);
-        std::fclose(f);
+static void logLine(const char* msg) {
+    const char* paths[] = {
+        "./data/startup.log",
+        "/accounts/1000/shared/books/readerpro_startup.log"
+    };
+    for (int i = 0; i < 2; ++i) {
+        FILE* f = std::fopen(paths[i], "a");
+        if (f) {
+            std::fprintf(f, "%s\n", msg);
+            std::fclose(f);
+        }
     }
 }
 
+static void logStep(const char* msg) {
+    QDir().mkpath("./data");
+    logLine(msg);
+}
+
+static void qtMsgHandler(QtMsgType type, const char* msg) {
+    const char* tag = "DEBUG: ";
+    if (type == QtWarningMsg) tag = "WARN: ";
+    else if (type == QtCriticalMsg) tag = "CRITICAL: ";
+    else if (type == QtFatalMsg) tag = "FATAL: ";
+    char buf[2048];
+    std::snprintf(buf, sizeof(buf), "%s%s", tag, msg);
+    logLine(buf);
+    if (type == QtFatalMsg) std::abort();
+}
+
 int main(int argc, char** argv) {
-    logStep("main entered");
+    qInstallMsgHandler(qtMsgHandler);
+    logStep("=== main entered ===");
     qmlRegisterType<QTimer>("qapps.library", 1, 0, "QTimer");
     qmlRegisterType<Book>("qapps.library", 1, 0, "Book");
     qmlRegisterType<Category>("qapps.library", 1, 0, "Category");
@@ -67,10 +90,16 @@ int main(int argc, char** argv) {
     qml->setContextProperty("_setting", g_appSetting);
     qml->setContextProperty("_trackMgr", trackMgr);
     logStep("main.qml loaded");
+    if (qml->hasErrors()) {
+        foreach (const QString& e, qml->errors()) logLine(("QML ERROR: " + e).toUtf8().constData());
+    }
 
     AbstractPane* root = qml->createRootObject<AbstractPane>();
     logStep(root ? "root object created" : "root object is NULL");
-    if (!root) return 1;
+    if (!root) {
+        foreach (const QString& e, qml->errors()) logLine(("QML ERROR: " + e).toUtf8().constData());
+        return 1;
+    }
     app.setScene(root);
     logStep("scene set");
 
