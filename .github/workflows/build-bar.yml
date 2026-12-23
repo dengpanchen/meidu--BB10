@@ -53,7 +53,7 @@ jobs:
             -DCMAKE_TOOLCHAIN_FILE=/opt/bb10-toolchain.cmake \
             -DCMAKE_BUILD_TYPE=Release
           cmake --build "$PROJECT_DIR/build/cmake" --parallel 2
-          file "$PROJECT_DIR/build/cmake/arm/o.le-v7-g/Reader10.so"
+          ls -lh "$PROJECT_DIR/build/cmake/arm/o.le-v7-g/Reader10.so"
       - name: Repack unsigned development BAR
         run: |
           python3 "$PROJECT_DIR/tools/repack_bar.py" \
