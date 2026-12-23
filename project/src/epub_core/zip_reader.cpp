@@ -7,6 +7,14 @@
 
 namespace epubcore {
 
+using std::FILE;
+using std::fopen;
+using std::fseek;
+using std::ftell;
+using std::rewind;
+using std::fread;
+using std::fclose;
+
 namespace {
 
 uint16_t rd16(const unsigned char* p) {
