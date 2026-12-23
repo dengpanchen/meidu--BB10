@@ -46,7 +46,7 @@ static void qtMsgHandler(QtMsgType type, const char* msg) {
     else if (type == QtCriticalMsg) tag = "CRITICAL: ";
     else if (type == QtFatalMsg) tag = "FATAL: ";
     char buf[2048];
-    std::snprintf(buf, sizeof(buf), "%s%s", tag, msg);
+    snprintf(buf, sizeof(buf), "%s%s", tag, msg);
     logLine(buf);
     if (type == QtFatalMsg) std::abort();
 }
