@@ -91,13 +91,15 @@ int main(int argc, char** argv) {
     qml->setContextProperty("_trackMgr", trackMgr);
     logStep("main.qml loaded");
     if (qml->hasErrors()) {
-        foreach (const QString& e, qml->errors()) logLine(("QML ERROR: " + e).toUtf8().constData());
+        foreach (const QDeclarativeError& e, qml->errors())
+            logLine(("QML ERROR: " + e.toString()).toUtf8().constData());
     }
 
     AbstractPane* root = qml->createRootObject<AbstractPane>();
     logStep(root ? "root object created" : "root object is NULL");
     if (!root) {
-        foreach (const QString& e, qml->errors()) logLine(("QML ERROR: " + e).toUtf8().constData());
+        foreach (const QDeclarativeError& e, qml->errors())
+            logLine(("QML ERROR: " + e.toString()).toUtf8().constData());
         return 1;
     }
     app.setScene(root);
