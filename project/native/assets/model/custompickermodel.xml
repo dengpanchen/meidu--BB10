@@ -1,0 +1,43 @@
+<model>
+  <column loop="true" colspan="3" >
+    <pizza text="黑色" 			background="#000000" price="6" image=""/>
+	<pizza text="白色" 			background="#FFFFFF" price="6" image=""/>
+    <pizza text="昏灰" 		    background="#696969" price="5" image=""/>
+    <pizza text="灰色" 			background="#808080" price="8" image=""/>
+    <pizza text="芥末黄" 		background="#CCCC4D" price="6" image=""/>
+    <pizza text="暗灰" 			background="#A9A9A9" price="7" image=""/>
+    <pizza text="暗海绿" 		background="#8FBC8F" price="8" image=""/>
+    <pizza text="玫瑰褐" 		background="#8C8F8F" price="5" image=""/>
+    <pizza text="中海绿"		background="#3CB371" price="6" image=""/>
+    <pizza text="凫绿"			background="#008080" price="6" image=""/>
+    <pizza text="水手蓝"		background="#00477D" price="6" image=""/>
+    <pizza text="钢青色"		background="#4682B4" price="6" image=""/>
+    <pizza text="亮岩灰"		background="#778899" price="6" image=""/>
+    <pizza text="暗矿蓝"		background="#24367D" price="6" image=""/>
+    <pizza text="陈玫红"		background="#B85798" price="6" image=""/>
+    <pizza text="沙棕" 		    background="#E6C3C3" price="5" image=""/>
+	<pizza text="亮珊瑚" 		background="#F08080" price="5" image=""/>
+	<pizza text="珊瑚红" 		background="#FF7F50" price="5" image=""/>
+	<pizza text="亮鲑红" 		background="#FFA07A" price="5" image=""/>
+	<pizza text="粉扑桃" 		background="#FFDAB9" price="5" image=""/>
+	<pizza text="暗橄榄" 		background="#556B2F" price="5" image=""/>
+	<pizza text="中碧蓝" 		background="#66CDAA" price="5" image=""/>
+	<pizza text="碧蓝色" 		background="#7FFFD4" price="5" image=""/>
+	<pizza text="绿松石" 		background="#00CED1" price="5" image=""/>
+	<pizza text="普鲁士蓝" 		background="#003153" price="5" image=""/>
+	<pizza text="品蓝" 		    background="#4169E1" price="5" image=""/>
+	<pizza text="优品紫红" 		background="#E680FF" price="5" image=""/>
+	<pizza text="浅珍珠红" 		background="#FFB3E6" price="5" image=""/>
+	<pizza text="灰紫红" 		background="#DB7093" price="5" image=""/>
+	<pizza text="驼色" 		    background="#A16B47" price="5" image=""/>
+	<pizza text="海贝色" 		background="#FFF5EE" price="5" image=""/>
+    <pizza text="番木瓜色" 	    background="#FFEFD5" price="5" image=""/>
+	<pizza text="米黄色" 		background="#F5F5DC" price="5" image=""/>
+	<pizza text="象牙色" 		background="#FFFFF0" price="5" image=""/>
+	<pizza text="苹果绿" 		background="#8CE600" price="5" image=""/>
+	<pizza text="灰绿" 		    background="#98FB98" price="5" image=""/>
+	<pizza text="青瓷绿" 		background="#73E68C" price="5" image=""/>
+	<pizza text="深天蓝" 		background="#00BFFF" price="5" image=""/>
+	<pizza text="萨克斯蓝" 		background="#4798B3" price="5" image=""/>
+	<pizza text="普鲁士蓝" 		background="#003153" price="5" image=""/>  </column> 
+</model> 

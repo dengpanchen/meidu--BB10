@@ -1,0 +1,73 @@
+name: Build BB10 EPUB BAR
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  epub-core-tests:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Detect project directory
+        run: |
+          if [ -f project/CMakeLists.txt ]; then
+            echo "PROJECT_DIR=project" >> "$GITHUB_ENV"
+          else
+            echo "PROJECT_DIR=." >> "$GITHUB_ENV"
+          fi
+      - name: Generate EPUB fixtures and run C++ core tests
+        env:
+          EPUB_FIXTURE_DIR: ${{ github.workspace }}/fixtures
+        run: |
+          python3 "$PROJECT_DIR/tests/gen_fixtures.py"
+          # gen_fixtures.py writes to <script dir>/fixtures
+          mv "$PROJECT_DIR/tests/fixtures" "$EPUB_FIXTURE_DIR"
+          g++ -std=c++11 -Wall -Wextra -O2 -I"$PROJECT_DIR/src" \
+            "$PROJECT_DIR"/src/epub_core/*.cpp \
+            "$PROJECT_DIR/tests/epub_core_test.cpp" -o /tmp/epub_core_test
+          /tmp/epub_core_test
+
+  build-bar:
+    runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/xiazy/blackberry10-toolchain@sha256:60ce49510a37ed92368cca010bbaabf97b12d209b9fab179e8491b266bb2578f
+    steps:
+      - uses: actions/checkout@v4
+      - name: Detect project directory
+        run: |
+          if [ -f project/CMakeLists.txt ]; then
+            echo "PROJECT_DIR=project" >> "$GITHUB_ENV"
+          else
+            echo "PROJECT_DIR=." >> "$GITHUB_ENV"
+          fi
+      - name: Cross-compile Reader10.so for BB10 ARMv7
+        run: |
+          cmake -S "$PROJECT_DIR" -B "$PROJECT_DIR/build/cmake" \
+            -DCMAKE_TOOLCHAIN_FILE=/opt/bb10-toolchain.cmake \
+            -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$PROJECT_DIR/build/cmake" --parallel 2
+          file "$PROJECT_DIR/build/cmake/arm/o.le-v7-g/Reader10.so"
+      - name: Repack unsigned development BAR
+        run: |
+          python3 "$PROJECT_DIR/tools/repack_bar.py" \
+            --reader-so "$PROJECT_DIR/build/cmake/arm/o.le-v7-g/Reader10.so" \
+            --out "$GITHUB_WORKSPACE/build/Reader10Pro_epub_unsigned.bar"
+          python3 "$PROJECT_DIR/tools/audit_bar.py" \
+            "$GITHUB_WORKSPACE/build/Reader10Pro_epub_unsigned.bar"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Reader10Pro-epub-bar
+          path: build/Reader10Pro_epub_unsigned.bar
+          if-no-files-found: error
+      - name: Attach BAR to GitHub Release (tags)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/Reader10Pro_epub_unsigned.bar

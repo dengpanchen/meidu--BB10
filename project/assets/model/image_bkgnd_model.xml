@@ -1,0 +1,10 @@
+<model>
+    <item title="灰色纹理" 		imagePath="asset:///img/reading_bkgnd_0.jpg"/>   
+    <item title="暗羊皮卷" 		imagePath="asset:///img/reading_bkgnd_1.jpg"/>
+    <item title="怀旧黄纸" 		imagePath="asset:///img/reading_bkgnd_2.jpg"/>
+    <item title="牛皮黄纸" 		imagePath="asset:///img/reading_bkgnd_3.jpg"/>
+    <item title="灰羊皮卷" 		imagePath="asset:///img/reading_bkgnd_4.jpg"/>
+    <item title="温馨粉色" 		imagePath="asset:///img/reading_bkgnd_5.jpg"/>
+    <item title="浪漫桃心" 		imagePath="asset:///img/reading_bkgnd_6.jpg"/>
+	<item title="白色纸张"			imagePath="asset:///img/reading_bkgnd_7.jpg"/>
+</model>

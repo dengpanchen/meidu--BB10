@@ -1,0 +1,508 @@
+Archive-Manifest-Version: 1.5
+Archive-Created-By: BlackBerry Cascades BAR Packager 1.11
+
+Package-Type: application
+Package-Author: cloverappz.com.ltd
+Package-Author-Id: gYAAgMVGtVpjqkVwNZ-RjvRM_SE
+Package-Name: com.qapps.BB10ReaderPro
+Package-Id: gYABgL41bnud86o-ld2rS4uuHFQ
+Package-Version: 2.1.3.1
+Package-Version-Id: gYACgLDM7ImkGKVogUeK7WGmur8
+Package-Architecture: armle-v7
+Package-Locale: zh_CN
+Package-Author-Certificate-Hash: bp3rji2qQDgpDoDVwdIm9jLfgPtRfEZqxmlzsUrL1IOd0wGtYafMBUQHL7Hwge0tEtYquXuAFEuhzo-pwikerg
+Package-Issue-Date: 2016-04-01T09:36:00Z
+
+Application-Name: Reader 10 Pro
+Application-Id: gYADgHWggPz8-FiywA2XjcnTlP0
+Application-Description: text book reader
+Application-Version: 2.1.3.1
+Application-Version-Id: gYAEgJ0-PXtHV1NgPgH9g6h-amA
+Application-Requires-System: BlackBerry 10/10.3.1.0
+Application-Development-Mode: false
+
+Entry-Point-Name: Reader 10 Pro
+Entry-Point-Key: e1
+Entry-Point: LD_LIBRARY_PATH=app/native/lib:/usr/lib/qt4/lib CASCADES_THEME=default app/native/Reader10.so
+Entry-Point-Type: Qnx/Cascades
+Entry-Point-Icon: {120x120}native/icon.png:{144x144}native/pp_icon.png:{90x90}native/q10_icon.png:{96x96}native/z30_icon.png
+Entry-Point-Splash-Screen: {768x1280}native/splashScreen.png:{720x720}native/splashScreen_720.png:{1440x1440}native/pp_splash.png
+Entry-Point-Orientation: auto
+Entry-Point-User-Actions: access_shared
+Entry-Point-System-Actions: run_native
+
+Archive-Asset-Name: native/bar-descriptor.xml
+Archive-Asset-SHA-512-Digest: 6s0VEzPGylaYBdOMdj8BwLPHXctL0udQECuo3RdsF3luLmqdcPtih9JY1fOaIxwFPNWQEPPitkuxop2kfaujKA
+
+Archive-Asset-Name: native/assets/1280x720/PageFeature.qml
+Archive-Asset-SHA-512-Digest: ubMD40hxFpNFlbVoeY270zYeJhvk7Qv0qCX-4f0FZl60G7qTqLj8WsmtegX5i6ituvN99mzvAtmLVW8AhqLzSw
+
+Archive-Asset-Name: native/assets/1440x1440/PageFeature.qml
+Archive-Asset-SHA-512-Digest: 4HK-rqWUaGJD3h8U26oNjbsjIhuag_QEQORcoGcQnaf53MDC5Ix3LX1V5dxHSYRzxKgjgDYEUmGlp4PxId8nDA
+
+Archive-Asset-Name: native/assets/720x720/PageFeature.qml
+Archive-Asset-SHA-512-Digest: rN3YfHiuXqzpPVRoOSE75r2qkpXzoplOG2-qgxQOlvh2cGXHk72z3wFXoYKRVhPeEXno6QMJosiREciJq3CO6g
+
+Archive-Asset-Name: native/assets/AppCover.qml
+Archive-Asset-SHA-512-Digest: WE7k_B4ISR-ueoXTPFzruIxJDM_bydeFC4jGnMDQzr4Jr6AEUjRQBh7Z3XDs82XWMwZTzeny-00U2AVrRtpTkg
+
+Archive-Asset-Name: native/assets/BookListItem.qml
+Archive-Asset-SHA-512-Digest: di0WB35E4mDnHdfIm_ymtzW72Ls4CoQim9Fn-ygF1Dwa_9TpwKHn7ysZ0PPe3Ga57yTPtzcGNAbO3QKoADnxyQ
+
+Archive-Asset-Name: native/assets/Common.js
+Archive-Asset-SHA-512-Digest: J8-qREa9druOI9HnUqby4EHsCRlLX_1lQWzc90knOby2TpmHWBsFEOT0aG2Bn1jk2tuVNSArzHRy8MV8BIvg9A
+
+Archive-Asset-Name: native/assets/CustomColorCheckBox.qml
+Archive-Asset-SHA-512-Digest: hP7cNMw2_pcDXojyijeiooo3gSu38nf7s3uN7s-zOL-pMR7L1h2uNsj7uqZRmO9XG93yh9Olw-Exx9y_VsfEAQ
+
+Archive-Asset-Name: native/assets/CustomColorPicker.qml
+Archive-Asset-SHA-512-Digest: x5VjPfym0gUCrgbhaZqT_4dpypSY1UQ22rmMc7JLmgoQCaRDoaLgKw1nBRFkA-Jrt_h9TDp2ILOo39tH70O0Iw
+
+Archive-Asset-Name: native/assets/CustomSystemTitle.qml
+Archive-Asset-SHA-512-Digest: 67BfmhvvsSXH2g7lpa_JG_aA4e2BW0G95sXh2TOdeLIKTZU1u3z0fqqBwT1s2Uj0XHxltYwhcnKf0YKloMOOIA
+
+Archive-Asset-Name: native/assets/CustomTextToggleButton.qml
+Archive-Asset-SHA-512-Digest: xI0FEytSVJllXdcmm4U7ZQFRFc5di97sFAZ9QV7v2xONP7BiQRzFoo0YlFRcrtwK6QQqRl5N0DzDzHEWJg1KUQ
+
+Archive-Asset-Name: native/assets/CustomTipLabel.qml
+Archive-Asset-SHA-512-Digest: 39ZlIkaPDnqmV6w7MYynBPNWicSdJn42vXsfvZKQETLrhuXAsuEQXiogF1KOwoDlBqEuLQk93wxCY5gDbIZ9GA
+
+Archive-Asset-Name: native/assets/CustomTitleBar.qml
+Archive-Asset-SHA-512-Digest: 7Wqi1eN7Qe_gN5Kl6AgqQBLhcn8WrclGUn3VpA8uOSe9dODoT8JyRIvtME9wmBZkXShsa1t0q4flbDiroxxPJQ
+
+Archive-Asset-Name: native/assets/img/aic_encoding.png
+Archive-Asset-SHA-512-Digest: oXmIs-Fz2Q_nF_J_hzjvNMngKMxTeWJrnRxGPtGqZDsRLuSSoXMD1HJV0lMOseE5CnRWliCWuEAxC-Le0RIsew
+
+Archive-Asset-Name: native/assets/img/aic_library.png
+Archive-Asset-SHA-512-Digest: ZMPFpc8QEp8plyPldKKvd2XD-k49mlZTRUOzILIfROmdXhXKWrXPXIuCYotjlGxA1ycVigdZXhjvz4Le9FvCiQ
+
+Archive-Asset-Name: native/assets/img/aic_rename.png
+Archive-Asset-SHA-512-Digest: P9EOOR_NqiU-r8FIEk-85HENmyMRWBkwUJ3yBmqAXtjBRbCfIKvytQa5OEowIev5o4g5x-QqKFrlxfqhJD8n1w
+
+Archive-Asset-Name: native/assets/img/aic_update.png
+Archive-Asset-SHA-512-Digest: UA_luPCBxdTJfmXaOnyX_nAzaL2NMGf31BODXJhTDfCsYMduJNjxGFmK1R95LMV1XJbwVWClHohcIvH0RuEx1w
+
+Archive-Asset-Name: native/assets/img/battery_00.png
+Archive-Asset-SHA-512-Digest: W-fjfvwlos7vccY3FUq8tu8GG9-KALBjNpWU8siUaBATu9MZOrSlv9IyacKtJBrsBWzagp5EAwuCJjFStivipg
+
+Archive-Asset-Name: native/assets/img/battery_00_dark.png
+Archive-Asset-SHA-512-Digest: 1JHAoVR3FlBiuDA8T8s0hWurIVHXSduYicXGXn9qAK2LO5R80dm_nylbuamFhZXa3uYMrNfIQBf9Aa1DzA4X3w
+
+Archive-Asset-Name: native/assets/img/battery_100.png
+Archive-Asset-SHA-512-Digest: r9jxW-uYuy12DeJ2Z5Ar1Zq2jl4rmc-G4Xja_KJxFa_dIbEb-grn8Or5V9eZl5BcL-V3Dl9Va1i4TmRelKbb0w
+
+Archive-Asset-Name: native/assets/img/battery_100_dark.png
+Archive-Asset-SHA-512-Digest: 68_ZzKqVnt9tpwEYsFp2bZGNSwNR1ADQyJfIubaSZEDTM9Qds9FjbhEeJV0A7OZdfUsYkpVMORMpHjVcetZRgg
+
+Archive-Asset-Name: native/assets/img/battery_20.png
+Archive-Asset-SHA-512-Digest: 3LkFseKygsDO8oa-cuBAia55ES17tKkfmV2Ue5P7TzEzPj2BahuUF-bWqXyQrU4Jux7TFPLV9u1kwyY9fivWDA
+
+Archive-Asset-Name: native/assets/img/battery_20_dark.png
+Archive-Asset-SHA-512-Digest: 7HNxKM5M7hOtL0l324ykGdcFhovod8AXpf2CBsWVf2u9cPxvdcjQaUfm1Shbcd7JuIcOn-rQxnoFb5JSqzMq_Q
+
+Archive-Asset-Name: native/assets/img/battery_40.png
+Archive-Asset-SHA-512-Digest: Im0QXmj_S2HVhEgHi2KDfU07cN76-l--jZ0Lg7pYFQrQX2GYYZLnrki5Wobmc7C4E0ILl1UQtKuCATB8gEGxKQ
+
+Archive-Asset-Name: native/assets/img/battery_40_dark.png
+Archive-Asset-SHA-512-Digest: ocUZTLl-RTUqx1vU2oZYu6nlyoU8s1rhbuckFXLrwtK6thfBmLVhwL0ZZcaS-_OPWL-YfzAdwZJMh-9ZG2TfaA
+
+Archive-Asset-Name: native/assets/img/battery_60.png
+Archive-Asset-SHA-512-Digest: yT-dEteHt22UaO-1kDVwf3ehobsM0eZrZj0fNCiUD6iduR1I7PWiSCsKyar2qFYDZHe9TXDCF3MRgf8TBkotiA
+
+Archive-Asset-Name: native/assets/img/battery_60_dark.png
+Archive-Asset-SHA-512-Digest: pwonhJ8KwFT5x6e-zJQZ-bIQMAzbtpsq4Wsdg0N0Jgq5pCYLe39q7btDo-zKeqJuNn91zDilB1nAYw3WuuOygg
+
+Archive-Asset-Name: native/assets/img/battery_80.png
+Archive-Asset-SHA-512-Digest: 8Kn-6C2ilqa3RvddDGjgS5b93LgKDhAySs2C0rFoZdDPtEXo8GAp5QcY72iEk_RxamHWqwEsP755Du7cmPRITg
+
+Archive-Asset-Name: native/assets/img/battery_80_dark.png
+Archive-Asset-SHA-512-Digest: s7S0O7nQ-DfG5qi5JN8y7yQ0-4er3OPW3dGyIieyZEK_2u0bxCk3KSKyDA7l6VqdvsH9CWv_gzxMhliMRTYoOw
+
+Archive-Asset-Name: native/assets/img/battery_90.png
+Archive-Asset-SHA-512-Digest: ft-6V97V6gx2SwVt0_FySUGzRRo8tNMMbPy-Cfy4osb8fDM7fAlaK8cPW5myeq9X0Tj8VAFkD2Tl5Sg_gwm2Bw
+
+Archive-Asset-Name: native/assets/img/battery_90_dark.png
+Archive-Asset-SHA-512-Digest: TXZV2oLLNpokqX4M1WUX5_QFsZyaHKNRh8tVDmIgc1uhspPqq1vkRsO7Zr-86JHC9B7u7C1KBdcjdSfh_AXjqg
+
+Archive-Asset-Name: native/assets/img/battery_charging.png
+Archive-Asset-SHA-512-Digest: YurNjfUrsG9WnatrMctuYeH2mqzJg9Dg8UOWot7fSi6-3MKHViKj_E1NScB9EXnUEuN1G33tsGKbF2Y5QoB5tg
+
+Archive-Asset-Name: native/assets/img/bbm_barcode.png
+Archive-Asset-SHA-512-Digest: CSGYPI7zzA5-nkn6dLLMQwfLsq-rO8i624WI2UKFHrMGUWYSMnNcEt-A26BRPtNrVQRDKpkjJ8F9AOjG0xr-Pg
+
+Archive-Asset-Name: native/assets/img/bkgnd_lockme.amd
+Archive-Asset-SHA-512-Digest: yR47Hi0BbRvu8ElMDz4QrT9UDkakzBZRhjtUgKaxjadUAuIPWyZGeI_Mm8cxFIvcvGzOaID5gy00fXsgIsGXhQ
+
+Archive-Asset-Name: native/assets/img/books.png
+Archive-Asset-SHA-512-Digest: Qn6iF8wHCscDxclKAPyl-_JwhIdANdEEslUBS22q5YAJpeac2X9u0F1dR1LDcfu93tV-qR0dYv6uf5e4YHbttA
+
+Archive-Asset-Name: native/assets/img/coffee.png
+Archive-Asset-SHA-512-Digest: vQzh1XLgH4RcOiC6YRWZ91DbtHmZngmYcbk4uaNtVhcLKm27GSjWcCyh6jruJNKH5Fhy6_zx6WVbfCd6ljnQ0Q
+
+Archive-Asset-Name: native/assets/img/custom_tip.png
+Archive-Asset-SHA-512-Digest: K0qWPbh2-8IfYqd4gFJAd-mRUt7tpmWBYEa7ICBEZMe3c4MFojfRjQyhK2Xz34S1Iep5NYc0cymaoi20pEZSLw
+
+Archive-Asset-Name: native/assets/img/custom_toggle_info.png
+Archive-Asset-SHA-512-Digest: rft1bVgF4TtMT8aTMVznzf_KmstzPa3rdOUSQhmOnFh7eerkHbJyKi1umeeEXmuxhLOKbQ8JQrQeYatr1jR8gA
+
+Archive-Asset-Name: native/assets/img/day_mode.png
+Archive-Asset-SHA-512-Digest: AdnPMKuCN1gi0CdcSbGikhhHMEazh4DJJvfHA7SoS2lEnZEf7lnnkhx0PlzsUcJIs_1PnhhMRN7qc4HT6Ky6sA
+
+Archive-Asset-Name: native/assets/img/device_mem.png
+Archive-Asset-SHA-512-Digest: jT_lO8wy1z0xqiMgCrixCdWWqNTRrvajksZ2jHYorzunmdQGZQhxX9pAnoeHkxDRscoWx-bdwZm0ItMVQ2SSXA
+
+Archive-Asset-Name: native/assets/img/folder2.png
+Archive-Asset-SHA-512-Digest: RwlhCcefg0Vx48AREVFk5hoCJLk9D0neoW7m665VAMgFqnpKByxQgDJkJJFQ4aN1j9VAYPTO_FqgsWH1tIrSPQ
+
+Archive-Asset-Name: native/assets/img/fontsizeM.png
+Archive-Asset-SHA-512-Digest: JngHst9UyjnYRbIzoOesWEXEHlkJOxpagEfEMmpFQf__az-KmQSUnbr234x7287HeFksd488b72i6h336JG0TQ
+
+Archive-Asset-Name: native/assets/img/fontsizeP.png
+Archive-Asset-SHA-512-Digest: Y96b0Furso-4IODc3o1SFlWQIOKaF6J3KJ0eSt3PahMvqlvcrMjyo9MwYs3fKQ8c1aWMFltmG-r-vKgBrO6JoQ
+
+Archive-Asset-Name: native/assets/img/icon.png
+Archive-Asset-SHA-512-Digest: AEnON8qqDuH6-Vk3T3TPAbVxwpYLpBRz3pI_asSzaRK0pj6dlTlQ-FTAfl3Q1y5JW3QJ_Ee_RlIunHpdj5NVkQ
+
+Archive-Asset-Name: native/assets/img/ic_about.png
+Archive-Asset-SHA-512-Digest: lUUX7KJRDicqP6epz6GjTe8YRbS4UJ_0T9_HifDV27l1CCSMTTzXx5OeiyttWWj8FgRkf0RwipMvcI2FLy2Nmw
+
+Archive-Asset-Name: native/assets/img/ic_bkgnd_black.png
+Archive-Asset-SHA-512-Digest: k49o5gyouZ2QVkeu-7Q37uFWsZpuSjPWgerfmkFBDl44iWU0bhuOWAH8iXoyapnwwhPP4gIb39Uv2Ruh8Ai3yg
+
+Archive-Asset-Name: native/assets/img/ic_bkgnd_white.png
+Archive-Asset-SHA-512-Digest: xIRHB7pXy3xUJZQK6T7Nc3xjiA9xVxZ60-hi1lRBpYF8ZHn-wEgQcSmTwe4mF_Da2XoxeDtJ1eHP-wYhU6LtOA
+
+Archive-Asset-Name: native/assets/img/ic_book.png
+Archive-Asset-SHA-512-Digest: nBPYKg2g2EmtaYxjf7d1CcP-4DWPuxWdptnTzkwJ7A9HZhqMBosmdPf2yDftBxz8RvNUGC9yM2UsyP9Aizc_Eg
+
+Archive-Asset-Name: native/assets/img/ic_books.png
+Archive-Asset-SHA-512-Digest: gs5x7ZzGlTq68pIySCi_MlgPbuseNfjucFezyBZyx7BIqKzE-iLg9MTd7BY8jPpqZkPmBCTSpTZHvSkMHkRsEg
+
+Archive-Asset-Name: native/assets/img/ic_book_star.png
+Archive-Asset-SHA-512-Digest: dyDRQVIQ1o5ikJqqnz2y8zP0D8FiVrLEfs4XJDHoXRrGgJNXUH7Rw_dZQkrJkvP_XDG3sUsqEjOND7zUiBXfeQ
+
+Archive-Asset-Name: native/assets/img/ic_browser.png
+Archive-Asset-SHA-512-Digest: 3JKbfT9ORQw4lOsUIF4cIUdynEvxVRTLQ9QLR-WE8KRqR1SnNkaxvMYldFaRXk6L1vDtBMQfS9PM-jH3fcsMFA
+
+Archive-Asset-Name: native/assets/img/ic_cancel.png
+Archive-Asset-SHA-512-Digest: t01wperF8OTu7yJ3R3vA8BgBAs6yy_QkR2vXIZN-wLvXpea12we9uFbdsXVLwIxPGycg-kn8gKmQIqAfrPI_rA
+
+Archive-Asset-Name: native/assets/img/ic_copy.png
+Archive-Asset-SHA-512-Digest: vabfORtUGtv2y1xffJQI5qfhYESzBWyK7zw1qF56IZxtaOXMSL8_rZbgh4AMblgUapyW53xSLmU-hSIzB8JyPA
+
+Archive-Asset-Name: native/assets/img/ic_cut.png
+Archive-Asset-SHA-512-Digest: kFwLSULMRjQiIqymohLb0jnMV77iu5O89aB6ZMvL_zPkmpbl9B1luiWtpZ0KmbgAkslfNkJHQjMJVkFRUVA1uA
+
+Archive-Asset-Name: native/assets/img/ic_delete.png
+Archive-Asset-SHA-512-Digest: DNbObMm9dIxZnZONPaQk5mayfHfrKckQfVMc_QwTA2_71VclqLClJ5KzvOjDZPad8YFfzFUN-4M6-x8cSeFg9Q
+
+Archive-Asset-Name: native/assets/img/ic_done.png
+Archive-Asset-SHA-512-Digest: 5OjR8RfWabytXsqM1tiw8v4M_kmNWAVjvWsN4DO7ceJk1hmuhTTxTLoUBSW4rWmdvfh0ax5hgio6f1Ekbe2Kog
+
+Archive-Asset-Name: native/assets/img/ic_edit.png
+Archive-Asset-SHA-512-Digest: pM9pykULqigdbcqNwPDVKfdedi-U2jfIkVdxv30fbC5uC8G3WyLV69Z8QGt7iv6LcSnHzXTdPplD5ny2MJPkZw
+
+Archive-Asset-Name: native/assets/img/ic_email.png
+Archive-Asset-SHA-512-Digest: EzRTyzAx6v8w3ETLdjECF-f6OfSfFsFUClf_z94dNyvdAd8z7TDqndR_zhEyTmPH1oIJgTmc7KSpyWWEmZqJTA
+
+Archive-Asset-Name: native/assets/img/ic_entry.png
+Archive-Asset-SHA-512-Digest: ezUibnzroPwD1xsmKHF_h8BOluR0J3_H-6SgJMGRFzAsXR_gRTZBivtKGKRwqUnFPzhOmodvGgBymeuI7iXd5A
+
+Archive-Asset-Name: native/assets/img/ic_expand.png
+Archive-Asset-SHA-512-Digest: ewASGG1Wxfek6cbomJL5DP49pxDZ0pJtwoV0_hEb0GtEImZ5VsuOZPTVHYISx-DNU3SpR433Bf5A-5Ywi6DAsA
+
+Archive-Asset-Name: native/assets/img/ic_favor.png
+Archive-Asset-SHA-512-Digest: 7x453IFWZDCF22MYF-XyJr9GSMKmadEX4ISfjrmKEOvP2LfrfK_63dbjod6tbMedS6o4M_wR9OSpoR-3sGAgEA
+
+Archive-Asset-Name: native/assets/img/ic_favorite.png
+Archive-Asset-SHA-512-Digest: 8lVRfSEkH2UgRi_yWwrK3TtQgwUnYCttChqvPAurBObyfW3respP3QxwhntMZeh9XFgMe_O0yb7MhP-VVXuQDA
+
+Archive-Asset-Name: native/assets/img/ic_feedback.png
+Archive-Asset-SHA-512-Digest: 5WVAfjbGMrHLgGY8JZ-6VA5EA65EbjdHdWtN1NeN90be9qSilzVcT9Azd1Jm0ZC8cmdlEi7jEM0edNJII5OujA
+
+Archive-Asset-Name: native/assets/img/ic_folder.png
+Archive-Asset-SHA-512-Digest: 4jxIPUHD0341asg1MAFYzUdj786TyUEQ3Czv7RqmU8pfJttYQg1gtndgGzk6xViuNazQzw-g8JMrba2ULWGvqw
+
+Archive-Asset-Name: native/assets/img/ic_history.png
+Archive-Asset-SHA-512-Digest: Es3l6zRl03J9qJUkgbZDQavhhJ6R4OhVuCPApmimj1fH1XQgEfs0hquIC0PUPMMVa-_-WtTVqbwfF1b2zqaLUw
+
+Archive-Asset-Name: native/assets/img/ic_info.png
+Archive-Asset-SHA-512-Digest: lUUX7KJRDicqP6epz6GjTe8YRbS4UJ_0T9_HifDV27l1CCSMTTzXx5OeiyttWWj8FgRkf0RwipMvcI2FLy2Nmw
+
+Archive-Asset-Name: native/assets/img/ic_next.png
+Archive-Asset-SHA-512-Digest: R-gLJ9MRZh07WyB2QVRU-gZ4EC5T_QfXugSAHFfeC-DBNGn71UQqBHk-daMxabEDHb2uHbA4QbpqO8r0AfGOvA
+
+Archive-Asset-Name: native/assets/img/ic_night.png
+Archive-Asset-SHA-512-Digest: isyuxSBgVdvN6ZKASFDwZtC2Lu_OAf13gmF1j4r8qxVYoqO2qUSDdpx9ywIzd9fN8aPN7Jx-r36arugycZ4lCg
+
+Archive-Asset-Name: native/assets/img/ic_previous.png
+Archive-Asset-SHA-512-Digest: yGB5AbLD3rsIqGpdH-DsfqlcEA2It5graxKbCiDuBliVrie41eqgPVvrKk_MfNXmSbZxMVCme8XwxuBWJGYOWg
+
+Archive-Asset-Name: native/assets/img/ic_properties.png
+Archive-Asset-SHA-512-Digest: OvkyQnssXPSC6yY08yQSz8z0ffbHG6om5_b0SmzE8YunJnZM-VdC3FpEOfwhq-kr204ervNZOs7Hs1e1u_GURw
+
+Archive-Asset-Name: native/assets/img/ic_qapps_logo.png
+Archive-Asset-SHA-512-Digest: q--GT9xRtpCe0Gz-S4NaNsA6MYMai-TA4d3ugKnrBsOn4dhdZYF86jTe6vMURMRmy4WrAbKJ3tYhkywPRN16eQ
+
+Archive-Asset-Name: native/assets/img/ic_reading.png
+Archive-Asset-SHA-512-Digest: izX-qy5tMTAscOX-1L_qgOAHuS63cTRQMudOhAyixScFSePKuL6D2jIB3rGU5sSZkC5Px07FcVGoLTdvI0XnKw
+
+Archive-Asset-Name: native/assets/img/ic_reload.png
+Archive-Asset-SHA-512-Digest: HeiImbLIzp_jhpMMXsLLV4hg077BftpizukFxfs9uEQdb7u58KO22uNm-oY24onKtKwBkSvmcjOfq4bQFD89jQ
+
+Archive-Asset-Name: native/assets/img/ic_rename.png
+Archive-Asset-SHA-512-Digest: 7M0rOz8xl2mLFu9BZardFZY3QhU_86m0QMbvv0gx85Oif5xuESH_0Quo9Q8B6ZSpm9iieFGTgJw3FwfMa01MPA
+
+Archive-Asset-Name: native/assets/img/ic_reply.png
+Archive-Asset-SHA-512-Digest: 1ZEx8Q77DYrI4d5HO3Hddv-mZbN6eMPwqv1XtkU-elh2yhy5NfTTbxOMf7n_pKPv5BFpc3FpZUwcnCCHZZJLag
+
+Archive-Asset-Name: native/assets/img/ic_reset.png
+Archive-Asset-SHA-512-Digest: HeiImbLIzp_jhpMMXsLLV4hg077BftpizukFxfs9uEQdb7u58KO22uNm-oY24onKtKwBkSvmcjOfq4bQFD89jQ
+
+Archive-Asset-Name: native/assets/img/ic_return.png
+Archive-Asset-SHA-512-Digest: XPSOXOdLHQwU_5iCMnrAo_JO3Wp77LUzjw1g8lBO2cgVDo0kdh6m20_AiFxgB_NeEf_-mNtIaU4WxOMWcGmtKQ
+
+Archive-Asset-Name: native/assets/img/ic_review.png
+Archive-Asset-SHA-512-Digest: 0AGrLeL7t9RCW28JFz2elY0AW2pKOfj05shthxzj5y0Ddp3WgldxY8ESq9-KF0kcxjG-A0LjJ78w3InrKDg3CA
+
+Archive-Asset-Name: native/assets/img/ic_round_check.png
+Archive-Asset-SHA-512-Digest: uDDFF0Z5NpYsWl5eCOXnxxKR4DwgsDfaRKYJGucj8rUqu6HEegTw2pZWxfEuuZYJ50AbtKg6CEI_azT7Jnk-Uw
+
+Archive-Asset-Name: native/assets/img/ic_search.png
+Archive-Asset-SHA-512-Digest: mUrjb9Iy71e0FZ6veWMHn0d0iMDHz09qFUsdTuRWTBvl7qG2EAbGmeMhRuEEn6zyVhpsaE5i2Q4wHTx8MeNBhA
+
+Archive-Asset-Name: native/assets/img/ic_share.png
+Archive-Asset-SHA-512-Digest: KROSj2bU3J0vi-JMn2C8fRXSefLFtVB9SABtQxa0eT2CSvjsJpICfaBkd4s4OdYITVjkuDB3sX1oQaVyxJoo-Q
+
+Archive-Asset-Name: native/assets/img/ic_sort.png
+Archive-Asset-SHA-512-Digest: B-aCsh-P4XrtoUnqhsVKqQydkeyXppG2kb4RLnrCz9bcEZLrqJtwzCCMqCO61LxzRVJ96i05UbcmbicQq6O3sA
+
+Archive-Asset-Name: native/assets/img/ic_sun.png
+Archive-Asset-SHA-512-Digest: NvtQInGuhcJssBw67dEDs7p2OTEkW74NESZkJ401TTP4J-wvGapf3JIEmSpoDTdqfSQuEkdFIVud0BUfii78DA
+
+Archive-Asset-Name: native/assets/img/ic_to_bottom.png
+Archive-Asset-SHA-512-Digest: xpHXdpxwRkXv1e-xyYrCGRfKytB_F2y2qQjyaVqTi7dYMkmR00_g_QcdiTjVt_kgLWbRE5GHqriI6dpOXqiOWQ
+
+Archive-Asset-Name: native/assets/img/ic_to_top.png
+Archive-Asset-SHA-512-Digest: hPMNW6AswZ2xA06Ez0CJ3NgZWDR76l5ny3wkn58A9TfraisqpYn17XcCLje8fokQ3gU8qgqvsHKMldEina1eaw
+
+Archive-Asset-Name: native/assets/img/ic_unfavor.png
+Archive-Asset-SHA-512-Digest: a_6RcxQF-nDiSNoid7ysBDhQx7_Q23YNdrcBjVSdhn4NqXxrfdW1tBR1QETbLMEwKi-rp-azA1igPB2KRuAvgQ
+
+Archive-Asset-Name: native/assets/img/ic_user_color.png
+Archive-Asset-SHA-512-Digest: _hjXDEvhE6fxz7RSZaTCiWMapb1mpec_SDZ6pnhis99LFi3dPZhWV5nFanra9o-0AR01VwLQU6_e9l6nL9jGeg
+
+Archive-Asset-Name: native/assets/img/image_picker.png
+Archive-Asset-SHA-512-Digest: 6koIwL5AYAY3Cotm0TR3csdmCRkJvJqS9AHP-5DyTWCMQEo8do4N3rKHrZRQzfWSBYNoL5OWMux7ecKJ0lx6SA
+
+Archive-Asset-Name: native/assets/img/linespaceM.png
+Archive-Asset-SHA-512-Digest: JfBDpVAnB5BiL66vGiLUdhPyZeF38-vYxIN8Bix82_rpeKyOsF4RuSEmMlt-HwaF3U_Fxuhku_5M0uzDSgEU-w
+
+Archive-Asset-Name: native/assets/img/linespaceP.png
+Archive-Asset-SHA-512-Digest: Kn_-Xupn9Ql7NMGAS6GST5z02n_VuMFkUvmIRKSiGIk9HyfXqiTOPXtTHW0ebc7KCe7k_DobMHciIZHz2F0EdA
+
+Archive-Asset-Name: native/assets/img/margin_around.png
+Archive-Asset-SHA-512-Digest: k8FxNnUhngg8Tu3LofFeJErkkD66hD7TgG6HL-ixaHMufn0zEyTkNQPx5ZaFb4p8stgYacyd-7MPPym4qDmIDw
+
+Archive-Asset-Name: native/assets/img/margin_left_right.png
+Archive-Asset-SHA-512-Digest: pNULHczJXJocvKBAxn1sxcBzkBt83IvZTWAbMTFZ4VCzTcYx-AKkoEpiad2mgQORJkNCakCX7VSOBNCClkuY4w
+
+Archive-Asset-Name: native/assets/img/margin_none.png
+Archive-Asset-SHA-512-Digest: UXGkzFPxillZb3yjJZbvccv9jMEzA60ptwGnVmpog2xh9QXNBNk3GOKeAjedl9EgPJNw7NsTXyhlcygD-VWVbA
+
+Archive-Asset-Name: native/assets/img/pp_icon.png
+Archive-Asset-SHA-512-Digest: LJsKIRz5Om4TfK_5oejnbjATeQb4Ve9XDkyHRvhZwabLL-3WPLwBTVM9CcO2tHxoKw8rMsYnOPcqdR4aXzgSHg
+
+Archive-Asset-Name: native/assets/img/pp_splash.png
+Archive-Asset-SHA-512-Digest: mz6A2_fDN2vAusK54-cUjQgEsJ4R2stcgQl3T4kt9o9RfV0tISydT5Ax-sRr-OiUQDzeUyeWeMZjprlCueHPhQ
+
+Archive-Asset-Name: native/assets/img/q10_icon.png
+Archive-Asset-SHA-512-Digest: Dp5O76nuPFVZ00QujmZw_pW4HiNeh47sgcLmkSAMvSihm41pRk8TfC4q0xv0kIE1jFcYV0dmYJMi5VfSPnPT4A
+
+Archive-Asset-Name: native/assets/img/q_logo.png
+Archive-Asset-SHA-512-Digest: 3TnCWpyVzkQiRjK0TYvoRhy_0peWA3kgOlW_TkyErAt37lLZWBAfkX-GncdxDOtQKMbORXintYYFSN9s8u0Q6w
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_0.jpg
+Archive-Asset-SHA-512-Digest: w8G9ueW7Md5v_Fn0Y5JO-MDVp97_5WqGvj8mVplL7E-jpMwmgMvN8kC3OZ_YLqfaxKr12d_2beTmX9JdfOFhUA
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_1.jpg
+Archive-Asset-SHA-512-Digest: Ou0YpMRdzyy_BuTtcp8BB1apNy-OUGW-UlBwD4GJtCmecW7CQlnsg5sOCEFBDhdmzmWC-aDtvhR0mtFjV4vURw
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_2.jpg
+Archive-Asset-SHA-512-Digest: oPKTCP5L4IQCozw937Wr6i0mUO9q48KTO1kfgDiITpJlTkRshER82n3BRUxYzykoUo-8cENr9MgoY4fHA_PAlA
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_3.jpg
+Archive-Asset-SHA-512-Digest: IlVZOLN-gZK8YtECzxpewFJ2u5buFMJmkSDZLdXWFoJnaKmSiVs9o1Ufg-gSzO5YyWQVRQhzGoo7aImN2pejlw
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_4.jpg
+Archive-Asset-SHA-512-Digest: O6oOh6MGXxr8nLSbSFYg3kbHOGFi65FrS7dZ3Zwjp-FvFmbznIQots0pFJ-EUfdzD-gxj5BpFOLZL0jDqsrwJw
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_5.jpg
+Archive-Asset-SHA-512-Digest: T8Abm_D7AKUrsqudSx4GzxN5l2kmQb92GtvXYhCdDvEJ4N2sPydVQwJlg3bGLTdqIr6xnspsfS4GiN12pyMT8w
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_6.jpg
+Archive-Asset-SHA-512-Digest: CAjFVS5CkocX2UbZO5psltTAEIx5VNw_0z4zrxTbK03jm5Cgss04Cnn_HwKLA41-8LDtuE-qHNYauv-3PBnL5A
+
+Archive-Asset-Name: native/assets/img/reading_bkgnd_7.jpg
+Archive-Asset-SHA-512-Digest: FpPRrUXTzwZiIkc0vZ9n5UXz0GN3Cl_IMVdsX17xHrC6jXBqmFTdlkFpE7M7cRSly1FamUiclN4QB4wy4wLq5Q
+
+Archive-Asset-Name: native/assets/img/rotate.png
+Archive-Asset-SHA-512-Digest: L1nQpj5ollAGPziasprCNKRzPVHEe5wVNqUZbmLBvTnRvpDB37bWF9W8fSx5mZ0flXbbUB6LOO97SLevajUYVQ
+
+Archive-Asset-Name: native/assets/img/splashScreen.png
+Archive-Asset-SHA-512-Digest: mbMiB9QHlUtsxj4_VNafXfd1emnWgjdo40ix_kdQqfmrk0DZlc_ox6VI7ymXqxAxrYs3JI93_fKktbekcRWxDg
+
+Archive-Asset-Name: native/assets/img/splashScreen_720.png
+Archive-Asset-SHA-512-Digest: RwVMwEMjd-C64djW9mYKGOEFVGKwTND7t86Uvn6pf1Ab25fKO2ATSB_5OO3HoL7xtiwIBYGYHGFDUaj2yo8owg
+
+Archive-Asset-Name: native/assets/img/texture_setting_page.amd
+Archive-Asset-SHA-512-Digest: -VbO0VSnRUIBQxlF6HIuxSEczJu2ncWY-ZTi83pDIeeAKiMvY6DKyTUIY0jUZUX6WVi7C7069Ne4RMjfsHCINA
+
+Archive-Asset-Name: native/assets/img/texture_setting_page.png
+Archive-Asset-SHA-512-Digest: Q0Ia6YY1gl4sUO_uQlgOfce6cBeLICzOFTyT3PGKmEF14337FgauNBH_AhzwT0-J2H0QB4q6jDaXR0qXOgyILw
+
+Archive-Asset-Name: native/assets/img/tf_card.png
+Archive-Asset-SHA-512-Digest: VXacAbzKpt4Jezd4xE95w8eTLSiejuP5nK2vlN5OXU4SK_xOfDGH8ram3B5OyKvC1JKz59uN2ArapN4eA-K86Q
+
+Archive-Asset-Name: native/assets/img/up_level.png
+Archive-Asset-SHA-512-Digest: 84TAmTc_C4cbMKr61aaf0_SPAgQUG65qHeo_Kinbc-DPD1NYSIv0sEeUGRKr1ZlqQXVh7QhOXq4uKTDY4fDb_A
+
+Archive-Asset-Name: native/assets/img/z30_icon.png
+Archive-Asset-SHA-512-Digest: nkR62CEOvfsi6q6drxfV5B35sCaOPCW-ffsHLJzyF0B4ekmIctfd2Z6QaZA82VrzZdvBs3o_9fgUd0jXgZXdDQ
+
+Archive-Asset-Name: native/assets/img/z30_splash.png
+Archive-Asset-SHA-512-Digest: 6BOXEuYBvCtbCxl1nYzMmf4JCCVdOC57eE0cUoscVwnmGvhx0HWh_lkdM4T9hukZOrZBYHP73oIWZGRcitbwjw
+
+Archive-Asset-Name: native/assets/main.qml
+Archive-Asset-SHA-512-Digest: fRRqNfT8XB3DHi5yuHiPoQIw3RcrrBuivkWGt5uZIic8juvOP5NyRnp_rkTZSPXypbZj8Mdlr0oYUMf6jjiseQ
+
+Archive-Asset-Name: native/assets/model/custompickermodel.xml
+Archive-Asset-SHA-512-Digest: 83TxDsdGbz8ucTaS_azPPsPUCbM39dL1Qr9iH66JHB9aShL1o68-hyrL2FBwlvLJ4WRAXprCAxxn9uJc4S0DqA
+
+Archive-Asset-Name: native/assets/model/feature_model.xml
+Archive-Asset-SHA-512-Digest: qL9B_wNuEhhlWgYRoymbLuv1NkKvllpNUmNdboXfv8bfcBAP8g22pFR9HcyX2W4KBeM_Ztj8PQvpAs_uVhnQeg
+
+Archive-Asset-Name: native/assets/model/feature_model_1280x720.xml
+Archive-Asset-SHA-512-Digest: IZB5F_iy3l6Xe6aY2MuMx-DfDA1lzmC-sBvXkHHL6rncLVmNz3uNLjUNchzGjgCR0afKshKyv2T5KZOnwvbPoA
+
+Archive-Asset-Name: native/assets/model/feature_model_1440x1440.xml
+Archive-Asset-SHA-512-Digest: c_DUlgiuIy4GVMwGE1eVxb3bVKglOw-hhtmW6bY7GDHlts6WxoW1vNVgfSFBOZ9fzCFRGDIsgiuU7EG1ohRoIg
+
+Archive-Asset-Name: native/assets/model/feature_model_720x720.xml
+Archive-Asset-SHA-512-Digest: EhHJxLblJEFuXVf7zxtheeEXaIU-D-zsUy11dBEITkxUT82P6CsJ51byWo1vYrlZs4AcU7o94SP_Ro93Y-qFkw
+
+Archive-Asset-Name: native/assets/model/image_bkgnd_model.xml
+Archive-Asset-SHA-512-Digest: pcslIKoXSFODXh7sZvs_SlS9lq-pMU1OZtgFMHVbHz9qFfA4sUgFeR5uhTC_io1gfnmcqxhyne9XbmY3vzX5eg
+
+Archive-Asset-Name: native/assets/model/sponsor_model.xml
+Archive-Asset-SHA-512-Digest: zSPrnTLO0V9pBXAvizstNfENJ58_WliqpApncMDrhyre5nC-MFehbMLEBxj1MQ4rZmAH0bycDETQi0w881DsEQ
+
+Archive-Asset-Name: native/assets/PageAbout.qml
+Archive-Asset-SHA-512-Digest: zv2cIOnq3WUIQ4gU5qdg92jDvQF3kpm9puncZh7RgalHE2Hxdcd7HYXDamZG--q0qV1Lt0qOyM7vpdvbSgTnQA
+
+Archive-Asset-Name: native/assets/PageChapter.qml
+Archive-Asset-SHA-512-Digest: HdoG9G9p-NwpHRQ5XVQA9grnjZ9Lhm_6JKgxuSESp1LZULq2gKG4rbz34M2cWuXUess7B2YXZg6MxpXo2tHYFQ
+
+Archive-Asset-Name: native/assets/PageEncode.qml
+Archive-Asset-SHA-512-Digest: 7pbbzL8z7hz_sfahTxBqd98A1W_yZneL6glI6UVaSNVLKV_jsgTE6j0yIYkjyzaB7831pGn_pDjDYQVU5V5aVQ
+
+Archive-Asset-Name: native/assets/PageFeature.qml
+Archive-Asset-SHA-512-Digest: FfcKQH90IaovVrw-TlBz5_WhQquW6a7O0GVO_oF3JAklMIfNSPT2vfHddEqpfSBBPXrap7TzvHCvOM33_fadIA
+
+Archive-Asset-Name: native/assets/PageHelp.qml
+Archive-Asset-SHA-512-Digest: 1zmVoJs_L29Vh7EqmjgmAVO1erHaen6OUPs9e8Tfjrlj-nuYlZcSjDaiqr7Tu212ldaoNhh_QG8IdLobmgFlzA
+
+Archive-Asset-Name: native/assets/PageLibrary.qml
+Archive-Asset-SHA-512-Digest: yauUHR5_6P8XhO5fkoxA0_0je5F3d0kM4qZRMwAjrIf7AvE23OJuP3SMPNYWk6CxhcuVRVMw3cf-GUjAGp1ksQ
+
+Archive-Asset-Name: native/assets/PageProperty.qml
+Archive-Asset-SHA-512-Digest: XSv6_zlyc7TGEeXAVh14iai_rgd5zC5jcbQYVRoYLEqj1IYqWFfJfuO1JKXwD_6FaeuNRlITUp6gV6icJ9MnCA
+
+Archive-Asset-Name: native/assets/PageRecord.qml
+Archive-Asset-SHA-512-Digest: moVwuqvQWlm4GOtOcrSYFyzbMle4qkr8YRRdX1y2Y_JHIkvYtx5mFW5-94DBhTDzNRYVbPJ8wkJ6WgddmA-LAA
+
+Archive-Asset-Name: native/assets/PageReview.qml
+Archive-Asset-SHA-512-Digest: Inq8QQwKMZFKfI1J3IrFROo3V7yGYIuqPw4QKVK2sDS3EZ5tIw_1G2Jsa1tNFks5sjCBj84rb8Po3IYxKVFbuw
+
+Archive-Asset-Name: native/assets/PageSearch.qml
+Archive-Asset-SHA-512-Digest: c-KjA5DHs6M_3N17bIbbuM075JfsOMUeuV5OJtQ5WF3qOHnWWBXjhEAtpHpqi9kI_0O0XZqPZdf0qbyrvEZyRw
+
+Archive-Asset-Name: native/assets/PageSetting.qml
+Archive-Asset-SHA-512-Digest: XrYGVH3UHj3vUeMyzZqMdwKUiBAIKIWdM7dxJZcIdpE_YxbFhVk5FtIyQf-V5BJQjEZED9J3Twt59Ly9tt_FFg
+
+Archive-Asset-Name: native/assets/PageSponsor.qml
+Archive-Asset-SHA-512-Digest: BOmPBt7AGsbb8GAAxFJj5VC5J7ORcN1CimBH8s7fvl6u4mtoeflvg1eHUXAsdOdlz2Adc1PHWxjwhzVUnnD7vg
+
+Archive-Asset-Name: native/assets/PageThemePreview.qml
+Archive-Asset-SHA-512-Digest: H44BSEKs_moungFBByIYudgCf_E9NhNB_nf-wjA79sqMnNgLEYw3fnCmOoFaUt4YTla86tOdAgPU-JS1pAALrg
+
+Archive-Asset-Name: native/assets/PageVoice.qml
+Archive-Asset-SHA-512-Digest: FKVooyoy5hSchEAzHoOgaRRTyzC4EG-tHCF1CcfcmN0qUmZXKFAwxJkJIgxftxxMsDTVo97Uqavr3RHHfvtmhw
+
+Archive-Asset-Name: native/assets/PullToRefreshListView.qml
+Archive-Asset-SHA-512-Digest: 9zh0octPUYIbV7TP9t3_nMI-T3cXfTDrBmGR8pYlapR8dQE5BJS1u-dGHN4cKksjIePzk0OEzcz_qQm8UzG-Kg
+
+Archive-Asset-Name: native/assets/RefreshHeader.qml
+Archive-Asset-SHA-512-Digest: Lnr3m_NZ5O__m3GXbKm75gthNjleBjxMMzrz2IQ23npNZLBDfuqU_TFTbikPLo_z2MrTlUwQDLcbcBSdZWlCHw
+
+Archive-Asset-Name: native/assets/SheetAddCategory.qml
+Archive-Asset-SHA-512-Digest: H_iQHVCBuamHjhq-XjhfycveRTRb9D9cBLEWbeDdJb0l6xcZ1zRLH1h6vz6zTuEiPBgQZDhdSBidoZQV-vajNw
+
+Archive-Asset-Name: native/assets/SheetAddDetail.qml
+Archive-Asset-SHA-512-Digest: dIE8pZ4fJmNaqC7OouHYtG0zWEatUBNfm0OYRgMJ6XXOdxhUsGHKrJEKLtSYfrlRc767zy2TiaNFr9E50o6cpw
+
+Archive-Asset-Name: native/assets/SheetPassword.qml
+Archive-Asset-SHA-512-Digest: Whetf6-1dOCE5tQIn0rqMQrOq77eunui-7MQpo86oBruE6eN6qCOZjyr9lMtR_oDyqECbPTbp_n5PU1kvUFUPg
+
+Archive-Asset-Name: native/assets/SheetSelectCategory.qml
+Archive-Asset-SHA-512-Digest: Bigy7EDKCzFw9cUElRQ3z0f-TWHYGG9BtulzSmGBmfTYkfUIVjHqaUl91-QmiVUIdECYPFHyhwueGrYXxrSgNw
+
+Archive-Asset-Name: native/assets/TextListItem.qml
+Archive-Asset-SHA-512-Digest: 7rz3cLLX3KcyUSGQ47yMwKm1Y2tlGBAvPDU9cVdKyq5oKuUS9eCmJ1TP4NB9gZsVhrbbAlAciiFeWnkRifF9wA
+
+Archive-Asset-Name: native/assets/VoiceListItem.qml
+Archive-Asset-SHA-512-Digest: rkgzl3I2gNUL1EFE6lPoMJyPJhy8DpGQMjHvicbMkhxS-hI7gQ-Di9qVmJJy6W8GZvevxnpD_wp8W3xqCu-0Mg
+
+Archive-Asset-Name: native/qm/Reader10.qm
+Archive-Asset-SHA-512-Digest: lXqfbDYkSPPZqCVDhSpruwvUqMCw2-aIXjq0sS1GUhc7jDghxiDrgatwPVntm535q2z8zG0Gcw6VxyLh7JzlNw
+
+Archive-Asset-Name: native/qm/Reader10_zh_CN.qm
+Archive-Asset-SHA-512-Digest: -VG1Ef-xprlLG8rp3ya0Gy_4KVYFg9fIPnAnnRtTBL3imbNnnYY8rWu3nQvtpST8GVt_BU7PEdIJADdSa0UbeA
+
+Archive-Asset-Name: native/AppCover.qml
+Archive-Asset-SHA-512-Digest: WE7k_B4ISR-ueoXTPFzruIxJDM_bydeFC4jGnMDQzr4Jr6AEUjRQBh7Z3XDs82XWMwZTzeny-00U2AVrRtpTkg
+
+Archive-Asset-Name: native/icon.png
+Archive-Asset-SHA-512-Digest: AEnON8qqDuH6-Vk3T3TPAbVxwpYLpBRz3pI_asSzaRK0pj6dlTlQ-FTAfl3Q1y5JW3QJ_Ee_RlIunHpdj5NVkQ
+
+Archive-Asset-Name: native/splashScreen.png
+Archive-Asset-SHA-512-Digest: mbMiB9QHlUtsxj4_VNafXfd1emnWgjdo40ix_kdQqfmrk0DZlc_ox6VI7ymXqxAxrYs3JI93_fKktbekcRWxDg
+
+Archive-Asset-Name: native/splashScreen_720.png
+Archive-Asset-SHA-512-Digest: RwVMwEMjd-C64djW9mYKGOEFVGKwTND7t86Uvn6pf1Ab25fKO2ATSB_5OO3HoL7xtiwIBYGYHGFDUaj2yo8owg
+
+Archive-Asset-Name: native/pp_icon.png
+Archive-Asset-SHA-512-Digest: LJsKIRz5Om4TfK_5oejnbjATeQb4Ve9XDkyHRvhZwabLL-3WPLwBTVM9CcO2tHxoKw8rMsYnOPcqdR4aXzgSHg
+
+Archive-Asset-Name: native/q10_icon.png
+Archive-Asset-SHA-512-Digest: Dp5O76nuPFVZ00QujmZw_pW4HiNeh47sgcLmkSAMvSihm41pRk8TfC4q0xv0kIE1jFcYV0dmYJMi5VfSPnPT4A
+
+Archive-Asset-Name: native/z30_icon.png
+Archive-Asset-SHA-512-Digest: nkR62CEOvfsi6q6drxfV5B35sCaOPCW-ffsHLJzyF0B4ekmIctfd2Z6QaZA82VrzZdvBs3o_9fgUd0jXgZXdDQ
+
+Archive-Asset-Name: native/z30_splash.png
+Archive-Asset-SHA-512-Digest: 6BOXEuYBvCtbCxl1nYzMmf4JCCVdOC57eE0cUoscVwnmGvhx0HWh_lkdM4T9hukZOrZBYHP73oIWZGRcitbwjw
+
+Archive-Asset-Name: native/pp_splash.png
+Archive-Asset-SHA-512-Digest: mz6A2_fDN2vAusK54-cUjQgEsJ4R2stcgQl3T4kt9o9RfV0tISydT5Ax-sRr-OiUQDzeUyeWeMZjprlCueHPhQ
+
+Archive-Asset-Name: native/Reader10.so
+Archive-Asset-SHA-512-Digest: RBhFXwUXBcOASW6M203U2OIAeGxtvl3LL4fXSCir-NL4Z-uKrqD3o4KVThsEn8BpaVTFJQ3zCEGteUQUJLe3zw
+Archive-Asset-Type: Qnx/Elf
+
+Archive-Asset-Name: native/assets/.assets.index
+Archive-Asset-SHA-512-Digest: LOXKxfby_xQibcIXU_XIdmPXy-WRhSpIcQZ2p6AtjIS2frLnE0v42Cp38qzfInUQrqqMKgxDw-5K8vVq8Fb0iw
+
+Archive-Asset-Name: META-INF/MANIFEST_zh_CN.bbr
+Archive-Asset-SHA-512-Digest: lW3aoWHL_YfOl-D4QCGwR_XP4TzjIbUYNMcak_cPG3w604fjWHQ3Ca-VMccyE6oSo9jGxam-nCpGmM_NPxEUiQ
+
