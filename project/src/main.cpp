@@ -13,6 +13,9 @@ using namespace bb::cascades;
 
 Setting* g_appSetting = 0;
 
+// QNX runtime does not export __dso_handle; clang emits it for static init guards.
+extern "C" void* __dso_handle = 0;
+
 int main(int argc, char** argv) {
     qmlRegisterType<Book>("qapps.library", 1, 0, "Book");
     qmlRegisterType<Category>("qapps.library", 1, 0, "Category");
