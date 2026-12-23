@@ -172,7 +172,7 @@ bool Database::createSettingRecord() {
               ":cmDelConfirm, :cmShowTip, :cmShowHelp, :cmTimeIndex, :cmDateIndex, :cmThemeIndex, "
               ":cmPwd, :cmPwdQ, :cmPwdA, :cmSortOrderIndex, :cmSortByIndex, :cmHumanizedTime)");
     q.bindValue(":id", 1);
-#define BIND(N, S) q.bindValue(":" S, g_appSetting->N())
+#define BIND(N, S) q.bindValue(":" S, g_appSetting->N());
     BIND(recVibrate, "recVibrate")
     BIND(recLedBlink, "recLedBlink")
     BIND(recSoundTip, "recSoundTip")
