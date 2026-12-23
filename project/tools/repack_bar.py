@@ -69,6 +69,8 @@ def main():
             manifest = f.read()
         manifest = re.sub(r"^Application-Development-Mode:.*$",
                           "Application-Development-Mode: true", manifest, flags=re.M)
+        manifest = re.sub(r"^Entry-Point-Type:.*$",
+                          "Entry-Point-Type: Qnx/Elf", manifest, flags=re.M)
         count = [0]
         def repl(m):
             rel = m.group(1)
