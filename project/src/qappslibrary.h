@@ -11,6 +11,7 @@
 #include <QByteArray>
 #include <QVariant>
 #include <QMap>
+#include <QUrl>
 #include <bb/cascades/DataModel>
 #include <bb/cascades/GroupDataModel>
 #include <bb/cascades/Color>
@@ -40,6 +41,10 @@ signals:
     void idChanged(int); void nameChanged(const QString &); void pathChanged(const QString &);
     void lastPositionChanged(qint64); void lastTimeChanged(qint64); void lengthChanged(qint64);
     void flagChanged(bool); void encodeChanged(const QString &); void dirChanged(int);
+private:
+    int m_id; QString m_name; QString m_path;
+    qint64 m_lastPosition; qint64 m_lastTime; qint64 m_length;
+    bool m_flag; QString m_encode; int m_dir;
 };
 
 class Category : public QObject {
@@ -62,6 +67,9 @@ public slots:
 signals:
     void idChanged(int); void nameChanged(const QString &); void colorChanged(int);
     void sizeChanged(int); void voiceCountChanged(int); void flagChanged(bool); void hasNewChanged(bool);
+private:
+    int m_id; QString m_name; int m_color; int m_size;
+    int m_voiceCount; bool m_flag; bool m_hasNew;
 };
 
 class Note : public QObject {
@@ -82,6 +90,8 @@ public slots:
 signals:
     void idChanged(int); void nameChanged(const QString &); void timeStampChanged(quint64);
     void flagChanged(bool); void voiceIdChanged(int);
+private:
+    int m_id; QString m_name; quint64 m_timeStamp; bool m_flag; int m_voiceId;
 };
 
 class Text : public QObject {
@@ -103,6 +113,9 @@ public slots:
 signals:
     void idChanged(int); void nameChanged(const QString &); void pathChanged(const QString &);
     void lastPositionChanged(qint64); void lengthChanged(qint64); void flagChanged(bool);
+private:
+    int m_id; QString m_name; QString m_path;
+    qint64 m_lastPosition; qint64 m_length; bool m_flag;
 };
 
 class Voice : public QObject {
@@ -144,6 +157,11 @@ signals:
     void noteCountChanged(int); void tagCountChanged(int); void picCountChanged(int);
     void addresserChanged(const QString &); void subjectChanged(const QString &);
     void placeChanged(const QString &); void extraInfoChanged(const QString &);
+private:
+    int m_id; QString m_title; QString m_filePath; QString m_format;
+    int m_categoryId; int m_duration; int m_size; quint64 m_timeStamp;
+    bool m_flag; int m_noteCount; int m_tagCount; int m_picCount;
+    QString m_addresser; QString m_subject; QString m_place; QString m_extraInfo;
 };
 
 class SearchResult : public QObject {
@@ -158,6 +176,8 @@ public slots:
     void setName(const QString &); void setOffset(qint64);
 signals:
     void nameChanged(const QString &); void offsetChanged(qint64);
+private:
+    QString m_name; qint64 m_offset;
 };
 
 class Setting : public QObject {
@@ -231,6 +251,17 @@ signals:
     void cmPwdChanged(const QString &); void cmPwdQChanged(const QString &); void cmPwdAChanged(const QString &);
     void cmSortOrderIndexChanged(const QString &); void cmSortByIndexChanged(const QString &);
     void cmHumanizedTimeChanged(const QString &);
+private:
+    bool m_recVibrate; bool m_recLedBlink; bool m_recSoundTip;
+    bool m_recWhenStart; bool m_recKeepLightOn; bool m_recBackground;
+    int m_recFormatIndex; int m_recQualityIndex; int m_recGainIndex;
+    int m_recPostIndex; int m_recStorageIndex; int m_recNoteAheadTime;
+    int m_recTimeCounterFontIndex; int m_recDefaultFolderId;
+    bool m_playPauseWhenEdit; int m_playStepIndex; bool m_playAutoPlay;
+    bool m_cmDelConfirm; bool m_cmShowTip; QString m_cmShowHelp;
+    int m_cmTimeIndex; int m_cmDateIndex; int m_cmThemeIndex;
+    QString m_cmPwd; QString m_cmPwdQ; QString m_cmPwdA;
+    QString m_cmSortOrderIndex; QString m_cmSortByIndex; QString m_cmHumanizedTime;
 };
 
 class Feeder : public QObject {
@@ -299,6 +330,9 @@ public slots:
     QUrl nextTrackUrl() const;
 signals:
     void hasRecordedTracksChanged();
+private:
+    bb::cascades::GroupDataModel *m_model;
+    bool m_hasTracks;
 };
 
 /* Context property "_db": SQL data access + GroupDataModel providers */
