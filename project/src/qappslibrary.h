@@ -194,18 +194,43 @@ class Setting : public QObject {
 public:
     explicit Setting(QObject *parent = 0);
     Q_INVOKABLE void reset();
-#define DECL(T, N) T N() const; public slots: void set##N(T); signals: void N##Changed(T); public:
-    DECL(bool, recVibrate) DECL(bool, recLedBlink) DECL(bool, recSoundTip)
-    DECL(bool, recWhenStart) DECL(bool, recKeepLightOn) DECL(bool, recBackground)
-    DECL(int, recFormatIndex) DECL(int, recQualityIndex) DECL(int, recGainIndex)
-    DECL(int, recPostIndex) DECL(int, recStorageIndex) DECL(int, recNoteAheadTime)
-    DECL(int, recTimeCounterFontIndex) DECL(int, recDefaultFolderId)
-    DECL(bool, playPauseWhenEdit) DECL(int, playStepIndex) DECL(bool, playAutoPlay)
-    DECL(bool, cmDelConfirm) DECL(bool, cmShowTip) DECL(QString, cmShowHelp)
-    DECL(int, cmTimeIndex) DECL(int, cmDateIndex) DECL(int, cmThemeIndex)
-    DECL(QString, cmPwd) DECL(QString, cmPwdQ) DECL(QString, cmPwdA)
-    DECL(QString, cmSortOrderIndex) DECL(QString, cmSortByIndex) DECL(QString, cmHumanizedTime)
-#undef DECL
+
+    bool recVibrate() const; bool recLedBlink() const; bool recSoundTip() const;
+    bool recWhenStart() const; bool recKeepLightOn() const; bool recBackground() const;
+    int recFormatIndex() const; int recQualityIndex() const; int recGainIndex() const;
+    int recPostIndex() const; int recStorageIndex() const; int recNoteAheadTime() const;
+    int recTimeCounterFontIndex() const; int recDefaultFolderId() const;
+    bool playPauseWhenEdit() const; int playStepIndex() const; bool playAutoPlay() const;
+    bool cmDelConfirm() const; bool cmShowTip() const; QString cmShowHelp() const;
+    int cmTimeIndex() const; int cmDateIndex() const; int cmThemeIndex() const;
+    QString cmPwd() const; QString cmPwdQ() const; QString cmPwdA() const;
+    QString cmSortOrderIndex() const; QString cmSortByIndex() const; QString cmHumanizedTime() const;
+
+public slots:
+    void setRecVibrate(bool); void setRecLedBlink(bool); void setRecSoundTip(bool);
+    void setRecWhenStart(bool); void setRecKeepLightOn(bool); void setRecBackground(bool);
+    void setRecFormatIndex(int); void setRecQualityIndex(int); void setRecGainIndex(int);
+    void setRecPostIndex(int); void setRecStorageIndex(int); void setRecNoteAheadTime(int);
+    void setRecTimeCounterFontIndex(int); void setRecDefaultFolderId(int);
+    void setPlayPauseWhenEdit(bool); void setPlayStepIndex(int); void setPlayAutoPlay(bool);
+    void setCmDelConfirm(bool); void setCmShowTip(bool); void setCmShowHelp(const QString &);
+    void setCmTimeIndex(int); void setCmDateIndex(int); void setCmThemeIndex(int);
+    void setCmPwd(const QString &); void setCmPwdQ(const QString &); void setCmPwdA(const QString &);
+    void setCmSortOrderIndex(const QString &); void setCmSortByIndex(const QString &);
+    void setCmHumanizedTime(const QString &);
+
+signals:
+    void recVibrateChanged(bool); void recLedBlinkChanged(bool); void recSoundTipChanged(bool);
+    void recWhenStartChanged(bool); void recKeepLightOnChanged(bool); void recBackgroundChanged(bool);
+    void recFormatIndexChanged(int); void recQualityIndexChanged(int); void recGainIndexChanged(int);
+    void recPostIndexChanged(int); void recStorageIndexChanged(int); void recNoteAheadTimeChanged(int);
+    void recTimeCounterFontIndexChanged(int); void recDefaultFolderIdChanged(int);
+    void playPauseWhenEditChanged(bool); void playStepIndexChanged(int); void playAutoPlayChanged(bool);
+    void cmDelConfirmChanged(bool); void cmShowTipChanged(bool); void cmShowHelpChanged(const QString &);
+    void cmTimeIndexChanged(int); void cmDateIndexChanged(int); void cmThemeIndexChanged(int);
+    void cmPwdChanged(const QString &); void cmPwdQChanged(const QString &); void cmPwdAChanged(const QString &);
+    void cmSortOrderIndexChanged(const QString &); void cmSortByIndexChanged(const QString &);
+    void cmHumanizedTimeChanged(const QString &);
 };
 
 class Feeder : public QObject {

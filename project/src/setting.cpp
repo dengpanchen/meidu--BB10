@@ -1,8 +1,8 @@
 #include "qappslibrary.h"
 
-#define SETTING_PROP(Type, Name) \
+#define SETTING_PROP(Type, Arg, Name) \
     Type Setting::Name() const { return m_##Name; } \
-    void Setting::set##Name(Type v) { if (m_##Name != v) { m_##Name = v; emit Name##Changed(v); } }
+    void Setting::set##Name(Arg v) { if (m_##Name != v) { m_##Name = v; emit Name##Changed(v); } }
 
 Setting::Setting(QObject* parent) : QObject(parent) { reset(); }
 
@@ -38,34 +38,34 @@ void Setting::reset() {
     m_cmHumanizedTime = "";
 }
 
-SETTING_PROP(bool, recVibrate)
-SETTING_PROP(bool, recLedBlink)
-SETTING_PROP(bool, recSoundTip)
-SETTING_PROP(bool, recWhenStart)
-SETTING_PROP(bool, recKeepLightOn)
-SETTING_PROP(bool, recBackground)
-SETTING_PROP(int, recFormatIndex)
-SETTING_PROP(int, recQualityIndex)
-SETTING_PROP(int, recGainIndex)
-SETTING_PROP(int, recPostIndex)
-SETTING_PROP(int, recStorageIndex)
-SETTING_PROP(int, recNoteAheadTime)
-SETTING_PROP(int, recTimeCounterFontIndex)
-SETTING_PROP(int, recDefaultFolderId)
-SETTING_PROP(bool, playPauseWhenEdit)
-SETTING_PROP(int, playStepIndex)
-SETTING_PROP(bool, playAutoPlay)
-SETTING_PROP(bool, cmDelConfirm)
-SETTING_PROP(bool, cmShowTip)
-SETTING_PROP(QString, cmShowHelp)
-SETTING_PROP(int, cmTimeIndex)
-SETTING_PROP(int, cmDateIndex)
-SETTING_PROP(int, cmThemeIndex)
-SETTING_PROP(QString, cmPwd)
-SETTING_PROP(QString, cmPwdQ)
-SETTING_PROP(QString, cmPwdA)
-SETTING_PROP(QString, cmSortOrderIndex)
-SETTING_PROP(QString, cmSortByIndex)
-SETTING_PROP(QString, cmHumanizedTime)
+SETTING_PROP(bool, bool, recVibrate)
+SETTING_PROP(bool, bool, recLedBlink)
+SETTING_PROP(bool, bool, recSoundTip)
+SETTING_PROP(bool, bool, recWhenStart)
+SETTING_PROP(bool, bool, recKeepLightOn)
+SETTING_PROP(bool, bool, recBackground)
+SETTING_PROP(int, int, recFormatIndex)
+SETTING_PROP(int, int, recQualityIndex)
+SETTING_PROP(int, int, recGainIndex)
+SETTING_PROP(int, int, recPostIndex)
+SETTING_PROP(int, int, recStorageIndex)
+SETTING_PROP(int, int, recNoteAheadTime)
+SETTING_PROP(int, int, recTimeCounterFontIndex)
+SETTING_PROP(int, int, recDefaultFolderId)
+SETTING_PROP(bool, bool, playPauseWhenEdit)
+SETTING_PROP(int, int, playStepIndex)
+SETTING_PROP(bool, bool, playAutoPlay)
+SETTING_PROP(bool, bool, cmDelConfirm)
+SETTING_PROP(bool, bool, cmShowTip)
+SETTING_PROP(QString, const QString &, cmShowHelp)
+SETTING_PROP(int, int, cmTimeIndex)
+SETTING_PROP(int, int, cmDateIndex)
+SETTING_PROP(int, int, cmThemeIndex)
+SETTING_PROP(QString, const QString &, cmPwd)
+SETTING_PROP(QString, const QString &, cmPwdQ)
+SETTING_PROP(QString, const QString &, cmPwdA)
+SETTING_PROP(QString, const QString &, cmSortOrderIndex)
+SETTING_PROP(QString, const QString &, cmSortByIndex)
+SETTING_PROP(QString, const QString &, cmHumanizedTime)
 
 #undef SETTING_PROP
