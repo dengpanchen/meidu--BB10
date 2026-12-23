@@ -1,10 +1,14 @@
 #include "qappslibrary.h"
 #include "database.h"
 
+#include <QDir>
+#include <cstdio>
 #include <QLocale>
+#include <QTimer>
 #include <QTranslator>
 #include <bb/cascades/AbstractPane>
 #include <bb/cascades/Application>
+#include <bb/cascades/Container>
 #include <bb/cascades/LocaleHandler>
 #include <bb/cascades/QmlDocument>
 #include <bb/cascades/SceneCover>
@@ -16,7 +20,18 @@ Setting* g_appSetting = 0;
 // QNX runtime does not export __dso_handle; clang emits it for static init guards.
 extern "C" void* __dso_handle = 0;
 
+static void logStep(const char* msg) {
+    QDir().mkpath("./data");
+    FILE* f = std::fopen("./data/startup.log", "a");
+    if (f) {
+        std::fprintf(f, "%s\n", msg);
+        std::fclose(f);
+    }
+}
+
 int main(int argc, char** argv) {
+    logStep("main entered");
+    qmlRegisterType<QTimer>("qapps.library", 1, 0, "QTimer");
     qmlRegisterType<Book>("qapps.library", 1, 0, "Book");
     qmlRegisterType<Category>("qapps.library", 1, 0, "Category");
     qmlRegisterType<Note>("qapps.library", 1, 0, "Note");
@@ -26,14 +41,17 @@ int main(int argc, char** argv) {
     qmlRegisterType<Setting>("qapps.library", 1, 0, "Setting");
     qmlRegisterType<Feeder>("qapps.library", 1, 0, "Feeder");
     qmlRegisterType<TrackManager>("qapps.library", 1, 0, "TrackManager");
+    logStep("qml types registered");
 
     Application app(argc, argv);
+    logStep("Application constructed");
 
     g_appSetting = new Setting(&app);
     App* ctxApp = new App(&app);
     Database* db = new Database(&app);
     Feeder* feeder = new Feeder(&app);
     TrackManager* trackMgr = new TrackManager(&app);
+    logStep("context objects constructed");
 
     QTranslator* translator = new QTranslator(&app);
     QString qm = QString("app/native/qm/Reader10_%1.qm").arg(QLocale().name());
@@ -48,15 +66,27 @@ int main(int argc, char** argv) {
     qml->setContextProperty("_feeder", feeder);
     qml->setContextProperty("_setting", g_appSetting);
     qml->setContextProperty("_trackMgr", trackMgr);
+    logStep("main.qml loaded");
+
     AbstractPane* root = qml->createRootObject<AbstractPane>();
+    logStep(root ? "root object created" : "root object is NULL");
+    if (!root) return 1;
     app.setScene(root);
+    logStep("scene set");
 
     QmlDocument* coverQml = QmlDocument::create("asset:///AppCover.qml").parent(&app);
     coverQml->setContextProperty("_app", ctxApp);
     coverQml->setContextProperty("_db", db);
     coverQml->setContextProperty("_setting", g_appSetting);
-    SceneCover* cover = coverQml->createRootObject<SceneCover>();
-    if (cover) app.setCover(cover);
+    Container* coverContent = coverQml->createRootObject<Container>();
+    logStep(coverContent ? "cover content created" : "cover content is NULL");
+    if (coverContent) {
+        SceneCover* cover = new SceneCover(&app);
+        cover->setContent(coverContent);
+        app.setCover(cover);
+        logStep("cover set");
+    }
 
+    logStep("entering exec");
     return Application::exec();
 }

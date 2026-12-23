@@ -73,7 +73,7 @@ Container {
             preferredWidth: 96.0
             preferredHeight: 96.0
             horizontalAlignment: HorizontalAlignment.Center
-            visible: (Qt.idPageRecord.pgBook == null) 
+            visible: (Qt.idPageRecord == null || Qt.idPageRecord.pgBook == null)
         }
     }
 
