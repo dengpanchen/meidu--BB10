@@ -10,8 +10,10 @@
 #include <bb/cascades/AbstractPane>
 #include <bb/cascades/Application>
 #include <bb/cascades/Container>
+#include <bb/cascades/Label>
 #include <bb/cascades/LocaleHandler>
 #include <bb/cascades/QmlDocument>
+#include <bb/cascades/Page>
 #include <bb/cascades/SceneCover>
 
 using namespace bb::cascades;
@@ -95,12 +97,27 @@ int main(int argc, char** argv) {
             logLine(("QML ERROR: " + e.toString()).toUtf8().constData());
     }
 
+    QString qmlErrors;
+    foreach (const QDeclarativeError& e, qml->errors()) {
+        QString line = "QML ERROR: " + e.toString();
+        qmlErrors += line + "\n";
+        logLine(line.toUtf8().constData());
+    }
+
     AbstractPane* root = qml->createRootObject<AbstractPane>();
     logStep(root ? "root object created" : "root object is NULL");
-    if (!root) {
-        foreach (const QDeclarativeError& e, qml->errors())
-            logLine(("QML ERROR: " + e.toString()).toUtf8().constData());
-        return 1;
+    if (!root || !qmlErrors.isEmpty()) {
+        foreach (const QDeclarativeError& e, qml->errors()) {
+            QString line = "QML ERROR: " + e.toString();
+            qmlErrors += line + "\n";
+            logLine(line.toUtf8().constData());
+        }
+        Label* errLabel = Label::create()
+            .text(qmlErrors.isEmpty() ? QString("root object is NULL") : qmlErrors)
+            .multiline(true);
+        Container* errBox = Container::create().add(errLabel);
+        root = Page::create().content(errBox);
+        logStep("showing error screen");
     }
     app.setScene(root);
     logStep("scene set");
