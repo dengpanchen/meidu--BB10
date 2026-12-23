@@ -25,7 +25,13 @@ add_executable(Reader10.so
 )
 
 target_compile_options(Reader10.so PRIVATE -std=gnu++11)
-target_include_directories(Reader10.so PRIVATE src src/epub_core)
+if(NOT DEFINED ENV{QNX_TARGET})
+    set(ENV{QNX_TARGET} "/opt/bb10-sdk/target/qnx6")
+endif()
+set(QT4_INC "$ENV{QNX_TARGET}/usr/include/qt4")
+target_include_directories(Reader10.so PRIVATE src src/epub_core
+    "${QT4_INC}/QtSql" "${QT4_INC}/QtGui" "${QT4_INC}/QtNetwork"
+    "${QT4_INC}/QtXmlPatterns" "${QT4_INC}/QtScript" "${QT4_INC}/QtSvg")
 target_link_libraries(Reader10.so PRIVATE
     bbcascades bbdevice bbsystem bbdata bbmultimedia
     QtDeclarative QtSql QtGui QtNetwork QtCore QtXmlPatterns

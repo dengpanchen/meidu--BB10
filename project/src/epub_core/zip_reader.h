@@ -1,7 +1,7 @@
 #ifndef EPUB_CORE_ZIP_READER_H
 #define EPUB_CORE_ZIP_READER_H
 
-#include <cstdint>
+#include <stdint.h>
 #include <string>
 #include <vector>
 
