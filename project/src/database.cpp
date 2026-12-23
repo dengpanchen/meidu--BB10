@@ -50,6 +50,10 @@ qint64 epubLengthOf(const QString& path) {
     return len;
 }
 
+QVariant field(const QSqlQuery& q, const char* name) {
+    return q.value(q.record().indexOf(QString::fromLatin1(name)));
+}
+
 QVariantMap bookToMap(const QSqlQuery& q) {
     QVariantMap m;
     m["id"] = q.value(0);
@@ -210,35 +214,35 @@ bool Database::readSettingRecord() {
     if (!g_appSetting) return false;
     QSqlQuery q(state->db);
     if (!q.exec("SELECT * FROM setting WHERE id = 1") || !q.next()) return false;
-    g_appSetting->setRecVibrate(q.value("recVibrate").toBool());
-    g_appSetting->setRecLedBlink(q.value("recLedBlink").toBool());
-    g_appSetting->setRecSoundTip(q.value("recSoundTip").toBool());
-    g_appSetting->setRecWhenStart(q.value("recWhenStart").toBool());
-    g_appSetting->setRecKeepLightOn(q.value("recKeepLightOn").toBool());
-    g_appSetting->setRecBackground(q.value("recBackground").toBool());
-    g_appSetting->setRecFormatIndex(q.value("recFormatIndex").toInt());
-    g_appSetting->setRecQualityIndex(q.value("recQualityIndex").toInt());
-    g_appSetting->setRecGainIndex(q.value("recGainIndex").toInt());
-    g_appSetting->setRecPostIndex(q.value("recPostIndex").toInt());
-    g_appSetting->setRecStorageIndex(q.value("recStorageIndex").toInt());
-    g_appSetting->setRecNoteAheadTime(q.value("recNoteAheadTime").toInt());
-    g_appSetting->setRecTimeCounterFontIndex(q.value("recTimeCounterFontIndex").toInt());
-    g_appSetting->setRecDefaultFolderId(q.value("recDefaultFolderId").toInt());
-    g_appSetting->setPlayPauseWhenEdit(q.value("playPauseWhenEdit").toBool());
-    g_appSetting->setPlayStepIndex(q.value("playStepIndex").toInt());
-    g_appSetting->setPlayAutoPlay(q.value("playAutoPlay").toBool());
-    g_appSetting->setCmDelConfirm(q.value("cmDelConfirm").toBool());
-    g_appSetting->setCmShowTip(q.value("cmShowTip").toBool());
-    g_appSetting->setCmShowHelp(q.value("cmShowHelp").toString());
-    g_appSetting->setCmTimeIndex(q.value("cmTimeIndex").toInt());
-    g_appSetting->setCmDateIndex(q.value("cmDateIndex").toInt());
-    g_appSetting->setCmThemeIndex(q.value("cmThemeIndex").toInt());
-    g_appSetting->setCmPwd(q.value("cmPwd").toString());
-    g_appSetting->setCmPwdQ(q.value("cmPwdQ").toString());
-    g_appSetting->setCmPwdA(q.value("cmPwdA").toString());
-    g_appSetting->setCmSortOrderIndex(q.value("cmSortOrderIndex").toString());
-    g_appSetting->setCmSortByIndex(q.value("cmSortByIndex").toString());
-    g_appSetting->setCmHumanizedTime(q.value("cmHumanizedTime").toString());
+    g_appSetting->setRecVibrate(field(q, "recVibrate").toBool());
+    g_appSetting->setRecLedBlink(field(q, "recLedBlink").toBool());
+    g_appSetting->setRecSoundTip(field(q, "recSoundTip").toBool());
+    g_appSetting->setRecWhenStart(field(q, "recWhenStart").toBool());
+    g_appSetting->setRecKeepLightOn(field(q, "recKeepLightOn").toBool());
+    g_appSetting->setRecBackground(field(q, "recBackground").toBool());
+    g_appSetting->setRecFormatIndex(field(q, "recFormatIndex").toInt());
+    g_appSetting->setRecQualityIndex(field(q, "recQualityIndex").toInt());
+    g_appSetting->setRecGainIndex(field(q, "recGainIndex").toInt());
+    g_appSetting->setRecPostIndex(field(q, "recPostIndex").toInt());
+    g_appSetting->setRecStorageIndex(field(q, "recStorageIndex").toInt());
+    g_appSetting->setRecNoteAheadTime(field(q, "recNoteAheadTime").toInt());
+    g_appSetting->setRecTimeCounterFontIndex(field(q, "recTimeCounterFontIndex").toInt());
+    g_appSetting->setRecDefaultFolderId(field(q, "recDefaultFolderId").toInt());
+    g_appSetting->setPlayPauseWhenEdit(field(q, "playPauseWhenEdit").toBool());
+    g_appSetting->setPlayStepIndex(field(q, "playStepIndex").toInt());
+    g_appSetting->setPlayAutoPlay(field(q, "playAutoPlay").toBool());
+    g_appSetting->setCmDelConfirm(field(q, "cmDelConfirm").toBool());
+    g_appSetting->setCmShowTip(field(q, "cmShowTip").toBool());
+    g_appSetting->setCmShowHelp(field(q, "cmShowHelp").toString());
+    g_appSetting->setCmTimeIndex(field(q, "cmTimeIndex").toInt());
+    g_appSetting->setCmDateIndex(field(q, "cmDateIndex").toInt());
+    g_appSetting->setCmThemeIndex(field(q, "cmThemeIndex").toInt());
+    g_appSetting->setCmPwd(field(q, "cmPwd").toString());
+    g_appSetting->setCmPwdQ(field(q, "cmPwdQ").toString());
+    g_appSetting->setCmPwdA(field(q, "cmPwdA").toString());
+    g_appSetting->setCmSortOrderIndex(field(q, "cmSortOrderIndex").toString());
+    g_appSetting->setCmSortByIndex(field(q, "cmSortByIndex").toString());
+    g_appSetting->setCmHumanizedTime(field(q, "cmHumanizedTime").toString());
     return true;
 }
 
