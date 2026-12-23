@@ -2,14 +2,12 @@
 cmake_minimum_required(VERSION 3.20)
 project(Reader10 LANGUAGES CXX)
 
-set(CMAKE_LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/arm/o.le-v7-g")
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/arm/o.le-v7-g")
 include(BB10Qt4)
 
 qt4_wrap_cpp(MOC_SOURCES src/qappslibrary.h)
 
-# BB10 Qnx/Cascades entry points are ET_DYN shared objects with SONAME and an
-# exported main(), loaded by the launcher via dlopen (matching the original BAR).
-add_library(Reader10.so SHARED
+add_executable(Reader10.so
     src/main.cpp
     src/models.cpp
     src/setting.cpp
@@ -26,9 +24,7 @@ add_library(Reader10.so SHARED
     ${MOC_SOURCES}
 )
 
-set_target_properties(Reader10.so PROPERTIES PREFIX "" SUFFIX "")
 target_compile_options(Reader10.so PRIVATE -std=gnu++11)
-target_link_options(Reader10.so PRIVATE -Wl,-soname,Reader10.so)
 if(NOT DEFINED ENV{QNX_TARGET})
     set(ENV{QNX_TARGET} "/opt/bb10-sdk/target/qnx6")
 endif()

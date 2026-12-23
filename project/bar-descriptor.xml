@@ -32,7 +32,7 @@
        <asset path="arm/o.le-v7-g/Reader10" entry="true" type="Qnx/Elf">Reader10</asset>
     </configuration>
     <configuration name="Device-Release">
-       <entryPointType>Qnx/Cascades</entryPointType>
+       <entryPointType>Qnx/Elf</entryPointType>
        <platformArchitecture>armle-v7</platformArchitecture>
        <asset path="arm/o.le-v7/Reader10.so" entry="true" type="Qnx/Elf">Reader10.so</asset>
     </configuration>

@@ -50,7 +50,10 @@ def main():
             for fn in filenames:
                 shutil.copy2(os.path.join(dirpath, fn), os.path.join(tgt_dir, fn))
 
-        # Overlay rebuilt ARM native library
+        # Overlay BAR descriptor (Qnx/Elf entry point) and rebuilt ARM native library
+        desc = os.path.join(PROJECT, "bar-descriptor.xml")
+        if os.path.isfile(desc):
+            shutil.copy2(desc, os.path.join(stage, "bar-descriptor.xml"))
         if args.reader_so:
             shutil.copy2(args.reader_so, os.path.join(stage, "Reader10.so"))
 
