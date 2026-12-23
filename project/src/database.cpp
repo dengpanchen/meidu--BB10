@@ -9,6 +9,7 @@
 #include <QSqlDatabase>
 #include <QSqlError>
 #include <QSqlQuery>
+#include <QSqlRecord>
 #include <QVariant>
 #include <bb/cascades/GroupDataModel>
 #include <bb/cascades/ItemGrouping>
@@ -263,7 +264,7 @@ bool Database::updateSettingRecord() {
               "cmDateIndex=:cmDateIndex, cmThemeIndex=:cmThemeIndex, cmPwd=:cmPwd, "
               "cmPwdQ=:cmPwdQ, cmPwdA=:cmPwdA, cmSortOrderIndex=:cmSortOrderIndex, "
               "cmSortByIndex=:cmSortByIndex, cmHumanizedTime=:cmHumanizedTime WHERE id=1");
-#define BIND(N, S) q.bindValue(":" S, g_appSetting->N())
+#define BIND(N, S) q.bindValue(":" S, g_appSetting->N());
     BIND(recVibrate, "recVibrate")
     BIND(recLedBlink, "recLedBlink")
     BIND(recSoundTip, "recSoundTip")
