@@ -23,29 +23,29 @@ Setting* g_appSetting = 0;
 // QNX runtime does not export __dso_handle; clang emits it for static init guards.
 extern "C" void* __dso_handle = 0;
 
+static FILE* g_logData = 0;
+static FILE* g_logShared = 0;
+static int g_msgCount = 0;
+
 static void logLine(const char* msg) {
-    const char* paths[] = {
-        "./data/startup.log",
-        "/accounts/1000/shared/books/readerpro_startup.log"
-    };
-    for (int i = 0; i < 2; ++i) {
-        FILE* f = std::fopen(paths[i], "a");
-        if (f) {
-            std::fprintf(f, "%s\n", msg);
-            std::fclose(f);
-        }
-    }
+    if (g_logData) { std::fprintf(g_logData, "%s\n", msg); std::fflush(g_logData); }
+    if (g_logShared) { std::fprintf(g_logShared, "%s\n", msg); std::fflush(g_logShared); }
 }
 
 static void logStep(const char* msg) {
     QDir().mkpath("./data");
+    if (!g_logData) {
+        g_logData = std::fopen("./data/startup.log", "a");
+        g_logShared = std::fopen("/accounts/1000/shared/books/readerpro_startup.log", "a");
+    }
     logLine(msg);
 }
 
 static void qtMsgHandler(QtMsgType type, const char* msg) {
-    const char* tag = "DEBUG: ";
-    if (type == QtWarningMsg) tag = "WARN: ";
-    else if (type == QtCriticalMsg) tag = "CRITICAL: ";
+    if (type == QtDebugMsg) return; // skip verbose debug spam
+    if (++g_msgCount > 500) return;  // bound log volume on QNX flash
+    const char* tag = "WARN: ";
+    if (type == QtCriticalMsg) tag = "CRITICAL: ";
     else if (type == QtFatalMsg) tag = "FATAL: ";
     char buf[2048];
     snprintf(buf, sizeof(buf), "%s%s", tag, msg);

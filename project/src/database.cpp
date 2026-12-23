@@ -1,7 +1,5 @@
 #include "database.h"
 
-#include "epub_core/epub_document.h"
-
 #include <QDir>
 #include <QDirIterator>
 #include <QFileInfo>
@@ -34,21 +32,9 @@ struct DbState {
 };
 
 DbState* state = 0;
-QMap<QString, qint64> g_epubLengthCache;
 
 bool isEpubPath(const QString& path) {
     return path.endsWith(".epub", Qt::CaseInsensitive);
-}
-
-qint64 epubLengthOf(const QString& path) {
-    QFileInfo fi(path);
-    QString key = QString("%1|%2|%3").arg(path).arg((qint64)fi.lastModified().toMSecsSinceEpoch()).arg(fi.size());
-    if (g_epubLengthCache.contains(key)) return g_epubLengthCache.value(key);
-    epubcore::EpubDocument doc;
-    qint64 len = 0;
-    if (doc.load(std::string(path.toLocal8Bit().constData()))) len = doc.totalLength();
-    g_epubLengthCache.insert(key, len);
-    return len;
 }
 
 QVariant field(const QSqlQuery& q, const char* name) {
@@ -306,7 +292,6 @@ int Database::createBookRecord(const QString& name, const QString& path,
     qint64 len = length;
     if (isEpubPath(path)) {
         enc = "EPUB";
-        len = epubLengthOf(path);
         if (len <= 0) len = QFileInfo(path).size();
     }
     QSqlQuery q(state->db);
@@ -443,7 +428,7 @@ void Database::readDir(const QString& dir) {
         if (suffix != "txt" && suffix != "epub") continue;
         m["dir"] = 2;
         m["encode"] = (suffix == "epub") ? "EPUB" : "GBK";
-        m["length"] = (suffix == "epub") ? epubLengthOf(fi.absoluteFilePath()) : (qint64)fi.size();
+        m["length"] = (qint64)fi.size();
         QSqlQuery q(state->db);
         q.prepare("SELECT * FROM book WHERE path=:path");
         q.bindValue(":path", fi.absoluteFilePath());
